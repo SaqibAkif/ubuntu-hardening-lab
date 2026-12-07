@@ -1,0 +1,4 @@
+State  Recv-Q  Send-Q  Local Address:Port  Peer Address:Port  Process
+LISTEN 0       4096    0.0.0.0:22         0.0.0.0:*          users:(("sshd",pid=xxx,fd=3))
+LISTEN 0       4096    [::]:22            [::]:*             users:(("sshd",pid=xxx,fd=4))
+Only SSH (22) listening - cups (631) removed
