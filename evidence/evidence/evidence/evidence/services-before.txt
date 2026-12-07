@@ -1,0 +1,6 @@
+State  Recv-Q  Send-Q  Local Address:Port  Peer Address:Port  Process
+LISTEN 0       4096    0.0.0.0:22         0.0.0.0:*          users:(("sshd",pid=xxx,fd=3))
+LISTEN 0       4096    127.0.0.1:631      0.0.0.0:*          users:(("cupsd",pid=xxx,fd=7))
+LISTEN 0       4096    [::]:22            [::]:*             users:(("sshd",pid=xxx,fd=4))
+LISTEN 0       4096    [::1]:631          [::]:*             users:(("cupsd",pid=xxx,fd=6))
+SSH (22) + CUPS (631) listening
