@@ -1,0 +1,1 @@
+uid=1001(ops) gid=1001(ops) groups=1001(ops),27(sudo)
